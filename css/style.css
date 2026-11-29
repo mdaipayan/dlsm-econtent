@@ -17,7 +17,7 @@
   /* Text */
   --color-text: #0f1b24;
   --color-text-muted: #56646d;
-  --color-text-faint: #94a1aa;
+  --color-text-faint: #5f6c75;
   --color-text-inverse: #f6f9fb;
 
   /* Primary accent — signal teal */
@@ -68,7 +68,7 @@
 
   --color-text: #dce6ea;
   --color-text-muted: #8fa0a8;
-  --color-text-faint: #5d6e76;
+  --color-text-faint: #7f9098;
   --color-text-inverse: #0c1418;
 
   --color-primary: #4fb2c4;
@@ -146,6 +146,8 @@ h1, h2, h3, h4 { font-family: var(--font-display); text-wrap: balance; line-heig
 p, li, figcaption { text-wrap: pretty; }
 
 a { color: var(--color-primary); text-decoration: none; }
+/* links inside running text are underlined, so they do not rely on colour alone */
+.prose p a, .prose li a, .callout a, .tsim-intro a { text-decoration: underline; text-underline-offset: 2px; }
 a:hover { color: var(--color-primary-hover); }
 
 ::selection { background: oklch(from var(--color-primary) l c h / 0.25); color: var(--color-text); }
