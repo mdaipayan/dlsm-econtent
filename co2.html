@@ -247,7 +247,7 @@
         </div>
 
         <h2 id="exam-practice">Exam practice</h2>
-        <p>Both questions are from the RTMNU Summer 2025 paper, 7 marks each. The same topics also came in Summer 2024. First write your own answer, then compare. The marks shown for each part are a guide only, not an official marking scheme.</p>
+        <p>Q1 to Q3 are from the RTMNU Summer 2025 paper, and Q4 is from Summer 2024. The topics of Q1 and Q2 came in both years. First write your own answer, then compare. The marks shown for each part are a guide only, not an official marking scheme.</p>
 
         <h3 id="exam-segments">Q1. State and explain various segment on which GPS surveying works. (7 marks)</h3>
         <p><strong>Meaning (1 mark):</strong> GPS is a satellite system that gives position, velocity and time anywhere on Earth, in all weather. It has three segments: space, control and user.</p>
@@ -344,6 +344,82 @@
             <p>&ldquo;Explain in detail GPS Software&rdquo; (Summer 2024, 6 marks): write this same answer, but explain field and office software as two types.</p>
           </div>
         </div>
+
+        <h3 id="exam-base-rover">Q3. Explain the function of Base and Rover receivers in GPS positioning in differential mode. (7 marks)</h3>
+        <p><strong>Principle (1 mark):</strong> Two receivers observe the same satellites at the same time. When they are near each other, their errors are almost the same. So the error found at a known point can be used to correct the new points.</p>
+        <p><strong>Function of base receiver (2 marks):</strong></p>
+        <ol>
+          <li>It stays fixed on a point with known coordinates.</li>
+          <li>For each satellite, it compares the measured distance with the correct distance.</li>
+          <li>The difference is the <strong>correction</strong>.</li>
+          <li>It sends the correction by radio or internet, or records data for later processing.</li>
+        </ol>
+        <p><strong>Function of rover receiver (2 marks):</strong></p>
+        <ol>
+          <li>It moves to the new points.</li>
+          <li>It observes the same satellites as the base.</li>
+          <li>It applies the correction to its own measurements.</li>
+          <li>It gives and stores the corrected coordinates of each point.</li>
+        </ol>
+        <p><strong>Two ways of correction (1 mark):</strong></p>
+        <ul>
+          <li><strong>Real time:</strong> the rover gets the correction immediately in the field.</li>
+          <li><strong>Post-processing:</strong> data of both receivers is processed later in the office.</li>
+        </ul>
+        <p><strong>Sketch (1 mark):</strong></p>
+        <figure class="diagram-card">
+          <svg viewBox="45 26 410 236" style="width:100%;max-width:520px;margin-inline:auto" role="img" aria-label="Sketch of base and rover: both receive signals from the same satellites, and the base on a known point sends corrections to the rover on new points">
+            <defs><marker id="ex-cor" markerWidth="11" markerHeight="11" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="var(--color-amber)"/></marker></defs>
+            <g fill="var(--color-text)"><rect x="123" y="48" width="14" height="14"/><rect x="101" y="51" width="19" height="8"/><rect x="140" y="51" width="19" height="8"/><rect x="243" y="36" width="14" height="14"/><rect x="221" y="39" width="19" height="8"/><rect x="260" y="39" width="19" height="8"/><rect x="363" y="48" width="14" height="14"/><rect x="341" y="51" width="19" height="8"/><rect x="380" y="51" width="19" height="8"/></g>
+            <path d="M130 66 V150 M246 54 L138 152 M356 66 L144 154 M144 66 L356 154 M254 54 L362 152 M370 66 V150" stroke="var(--color-primary)" stroke-width="1.2" fill="none"/>
+            <line x1="150" y1="174" x2="350" y2="174" stroke="var(--color-amber)" stroke-width="2.2" stroke-dasharray="7 4" marker-end="url(#ex-cor)"/>
+            <line x1="60" y1="202" x2="440" y2="202" stroke="var(--color-text-muted)" stroke-width="2.5"/>
+            <ellipse cx="130" cy="158" rx="14" ry="5" fill="var(--color-amber)"/><path d="M130 162 L116 200 M130 162 V200 M130 162 L144 200" stroke="var(--color-amber)" stroke-width="2" fill="none"/>
+            <ellipse cx="370" cy="158" rx="14" ry="5" fill="var(--color-success)"/><path d="M370 162 V200" stroke="var(--color-success)" stroke-width="3" fill="none"/>
+            <g font-size="15" font-weight="700" fill="var(--color-text)" text-anchor="middle"><text x="130" y="223">Base (known point)</text><text x="370" y="223">Rover (new points)</text></g>
+            <line x1="60" y1="247" x2="84" y2="247" stroke="var(--color-primary)" stroke-width="1.6"/><line x1="250" y1="247" x2="276" y2="247" stroke="var(--color-amber)" stroke-width="2.2" stroke-dasharray="7 4"/>
+            <g font-size="15" fill="var(--color-text)"><text x="92" y="252">Satellite signal</text><text x="284" y="252">Correction</text></g>
+          </svg>
+          <figcaption>Differential mode: base and rover observe the same satellites, and the base correction is applied at the rover.</figcaption>
+        </figure>
+
+        <p><em>Remember:</em> multipath and wrong antenna height are not the same at both receivers, so this method cannot remove them.</p>
+
+        <h3 id="exam-signals">Q4. Draw and explain various GPS signals. (8 marks)</h3>
+        <p><strong>Meaning (1 mark):</strong> Each GPS satellite continuously sends radio signals. Each signal has a carrier wave with ranging codes, and most signals also carry navigation data.</p>
+        <p><strong>1. Carrier waves (2 marks):</strong></p>
+        <table class="data-table">
+          <thead><tr><th>Carrier</th><th>Frequency</th><th>Wavelength</th></tr></thead>
+          <tbody>
+            <tr><td>L1</td><td>1575.42 MHz</td><td>about 19 cm</td></tr>
+            <tr><td>L2</td><td>1227.60 MHz</td><td>about 24 cm</td></tr>
+            <tr><td>L5</td><td>1176.45 MHz</td><td>about 25.5 cm</td></tr>
+          </tbody>
+        </table>
+        <p>Using two frequencies removes most of the ionospheric error.</p>
+        <p><strong>2. Ranging codes (2 marks):</strong> The receiver uses the code to find the signal travel time, and then the distance.</p>
+        <ul>
+          <li><strong>C/A code:</strong> open to all, sent on L1</li>
+          <li><strong>P(Y) code:</strong> more precise, for military users, sent on L1 and L2</li>
+          <li><strong>L2C and L5 codes:</strong> newer civil signals, open to all</li>
+        </ul>
+        <p><strong>3. Navigation data (1 mark):</strong> It gives the satellite orbit (ephemeris), clock correction and satellite health. It is sent slowly, at 50 bits per second on L1 C/A.</p>
+        <p><strong>Sketch (2 marks):</strong> The code and data are added to the carrier wave. Where they change, the wave turns upside down (phase change).</p>
+        <figure class="diagram-card">
+          <svg viewBox="10 -10 380 260" style="width:100%;max-width:520px;margin-inline:auto" role="img" aria-label="Sketch of a GPS signal in four rows: carrier wave, ranging code, navigation data and the transmitted signal, whose wave turns upside down where the code or data changes">
+            <text x="20" y="8" font-size="15" font-weight="700" fill="var(--color-text)">Carrier wave</text>
+            <path d="M20 32 q5 -26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0 q5 -26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0 q5 -26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0 q5 -26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0 q5 -26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0 q5 -26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linejoin="round"/>
+            <text x="20" y="74" font-size="15" font-weight="700" fill="var(--color-text)">Ranging code</text>
+            <path d="M20 86 V86 H80 V110 H140 V86 H200 V86 H260 V110 H320 V86 H380" fill="none" stroke="var(--color-amber)" stroke-width="2" stroke-linejoin="round"/>
+            <text x="20" y="140" font-size="15" font-weight="700" fill="var(--color-text)">Navigation data</text>
+            <path d="M20 152 V152 H80 V152 H140 V152 H200 V176 H260 V176 H320 V176 H380" fill="none" stroke="var(--color-success)" stroke-width="2" stroke-linejoin="round"/>
+            <text x="20" y="206" font-size="15" font-weight="700" fill="var(--color-text)">Transmitted signal</text>
+            <path d="M20 230 q5 -26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0 q5 26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0 q5 -26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0 q5 26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0 q5 -26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0 q5 26 10 0 t10 0 t10 0 t10 0 t10 0 t10 0" fill="none" stroke="var(--color-text)" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+          <figcaption>Parts of a GPS signal (not to scale). Where the code or data changes, the transmitted wave turns upside down.</figcaption>
+        </figure>
+
+        <p><em>To draw it easily:</em> draw only 3 or 4 code changes. The labels matter more than the number of waves.</p>
 
         <h2 id="quiz">Quick Check</h2>
         <div class="quiz-card" data-quiz>
