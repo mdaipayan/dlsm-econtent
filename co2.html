@@ -246,6 +246,105 @@
           </div>
         </div>
 
+        <h2 id="exam-practice">Exam practice</h2>
+        <p>Both questions are from the RTMNU Summer 2025 paper, 7 marks each. The same topics also came in Summer 2024. First write your own answer, then compare. The marks shown for each part are a guide only, not an official marking scheme.</p>
+
+        <h3 id="exam-segments">Q1. State and explain various segment on which GPS surveying works. (7 marks)</h3>
+        <p><strong>Meaning (1 mark):</strong> GPS is a satellite system that gives position, velocity and time anywhere on Earth, in all weather. It has three segments: space, control and user.</p>
+        <p><strong>1. Space segment (2 marks)</strong></p>
+        <ul>
+          <li>It has about 24&ndash;32 satellites in 6 orbital planes, at a height of about 20,200 km.</li>
+          <li>At least 4 satellites are visible from any open place at any time.</li>
+          <li>Each satellite has atomic clocks and sends signals on L1, L2 and L5.</li>
+          <li>The signal carries ranging codes and a navigation message.</li>
+        </ul>
+        <p><strong>2. Control segment (2 marks)</strong></p>
+        <ul>
+          <li><strong>Monitor stations</strong> track the satellites and collect their data.</li>
+          <li><strong>Master control station</strong> calculates the correct orbits and clock corrections.</li>
+          <li><strong>Ground antennas</strong> upload this data to the satellites.</li>
+        </ul>
+        <p><strong>3. User segment (1 mark)</strong></p>
+        <ul>
+          <li>It includes all GPS receivers and their users.</li>
+          <li>The receiver measures its distance from at least 4 satellites and calculates its position. The fourth satellite is needed to correct the receiver clock error.</li>
+        </ul>
+        <p><strong>Sketch (1 mark):</strong></p>
+        <figure class="diagram-card">
+          <svg viewBox="45 32 390 268" style="width:100%;max-width:520px;margin-inline:auto" role="img" aria-label="Sketch of the three GPS segments: satellites send signals to the control station and to the user receiver, and the control station uploads corrections to the satellites">
+            <defs><marker id="ex-sig" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="var(--color-primary)"/></marker><marker id="ex-up" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="var(--color-amber)"/></marker></defs>
+            <g fill="var(--color-text)"><rect x="123" y="58" width="14" height="14"/><rect x="101" y="61" width="19" height="8"/><rect x="140" y="61" width="19" height="8"/><rect x="233" y="42" width="14" height="14"/><rect x="211" y="45" width="19" height="8"/><rect x="250" y="45" width="19" height="8"/><rect x="343" y="58" width="14" height="14"/><rect x="321" y="61" width="19" height="8"/><rect x="360" y="61" width="19" height="8"/></g>
+            <g stroke="var(--color-primary)" stroke-width="1.8"><line x1="128" y1="80" x2="112" y2="164" marker-end="url(#ex-sig)"/><line x1="250" y1="64" x2="338" y2="158" marker-end="url(#ex-sig)"/><line x1="350" y1="80" x2="350" y2="158" marker-end="url(#ex-sig)"/></g>
+            <line x1="132" y1="168" x2="230" y2="66" stroke="var(--color-amber)" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#ex-up)"/>
+            <line x1="60" y1="210" x2="420" y2="210" stroke="var(--color-text-muted)" stroke-width="2.5"/>
+            <path d="M94 172 A20 20 0 0 0 130 180 Z" fill="var(--color-amber)"/><rect x="108" y="188" width="6" height="21" fill="var(--color-amber)"/>
+            <ellipse cx="350" cy="168" rx="14" ry="5" fill="var(--color-success)"/><path d="M350 172 L336 208 M350 172 V208 M350 172 L364 208" stroke="var(--color-success)" stroke-width="2" fill="none"/>
+            <g font-size="15" font-weight="700" fill="var(--color-text)" text-anchor="middle"><text x="116" y="231">Control segment</text><text x="350" y="231">User segment</text></g>
+            <rect x="60" y="253" width="12" height="12" fill="var(--color-text)"/><line x1="236" y1="259" x2="258" y2="259" stroke="var(--color-primary)" stroke-width="1.8"/><line x1="55" y1="286" x2="77" y2="286" stroke="var(--color-amber)" stroke-width="1.8" stroke-dasharray="6 4"/>
+            <g font-size="15" fill="var(--color-text)"><text x="86" y="264">Space segment</text><text x="266" y="264">Satellite signal</text><text x="86" y="291">Upload of corrections</text></g>
+          </svg>
+          <figcaption>Three segments of GPS: satellites send signals, the control segment tracks and corrects them, and the user receiver finds its position.</figcaption>
+        </figure>
+
+        <div class="callout">
+          <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></span>
+          <div>
+            <strong>If the question wording changes</strong>
+            <p>&ldquo;Explain in detail the various components of GPS&rdquo; (Summer 2024, 7 marks): write this same answer. Here, &ldquo;components&rdquo; means the three segments.</p>
+          </div>
+        </div>
+
+        <h3 id="exam-software">Q2. Explain in detail requirements of software in GPS surveying. (7 marks)</h3>
+        <p><strong>Need (1 mark):</strong> A receiver records only raw satellite data. Software is needed to plan the work, control the receiver, and change raw data into accurate coordinates and maps.</p>
+        <p><strong>Field software should (2 marks):</strong></p>
+        <ol>
+          <li>Create a job and set the coordinate system</li>
+          <li>Store the antenna height and point codes</li>
+          <li>Record raw data and show satellites, DOP and accuracy</li>
+          <li>Guide the user to a point for setting out</li>
+        </ol>
+        <p><strong>Office software should (3 marks):</strong></p>
+        <ol>
+          <li>Plan the survey time from satellite positions and DOP</li>
+          <li>Import data from different receivers, using the common RINEX format</li>
+          <li>Process baselines between receivers</li>
+          <li>Check loop closure and adjust the network</li>
+          <li>Convert WGS84 to map coordinates, such as UTM, and correct heights with a geoid model</li>
+          <li>Give an accuracy report and export to CAD or GIS</li>
+        </ol>
+        <p><em>Examples:</em> Leica Geo Office (LGO), RTKLIB (free), and QGIS for mapping.</p>
+        <p><strong>Sketch (1 mark):</strong></p>
+        <figure class="diagram-card">
+          <svg viewBox="0 0 300 292" style="width:100%;max-width:320px;margin-inline:auto" role="img" aria-label="Sketch of the work of GPS software in order: planning, field, processing and output">
+            <g text-anchor="middle">
+              <rect x="50" y="4" width="200" height="52" rx="10" fill="var(--color-primary-highlight)" stroke="var(--color-primary)"/>
+              <text x="150" y="26" font-size="16" font-weight="700" fill="var(--color-primary)">Planning</text>
+              <text x="150" y="45" font-size="14" fill="var(--color-text)">Satellites, DOP</text>
+              <path d="M150 58 V70" stroke="var(--color-text-muted)" stroke-width="2"/><path d="M144 69 L150 78 L156 69 Z" fill="var(--color-text-muted)"/>
+              <rect x="50" y="80" width="200" height="52" rx="10" fill="var(--color-primary-highlight)" stroke="var(--color-primary)"/>
+              <text x="150" y="102" font-size="16" font-weight="700" fill="var(--color-primary)">Field</text>
+              <text x="150" y="121" font-size="14" fill="var(--color-text)">Record raw data</text>
+              <path d="M150 134 V146" stroke="var(--color-text-muted)" stroke-width="2"/><path d="M144 145 L150 154 L156 145 Z" fill="var(--color-text-muted)"/>
+              <rect x="50" y="156" width="200" height="52" rx="10" fill="var(--color-primary-highlight)" stroke="var(--color-primary)"/>
+              <text x="150" y="178" font-size="16" font-weight="700" fill="var(--color-primary)">Processing</text>
+              <text x="150" y="197" font-size="14" fill="var(--color-text)">Baselines, checks</text>
+              <path d="M150 210 V222" stroke="var(--color-text-muted)" stroke-width="2"/><path d="M144 221 L150 230 L156 221 Z" fill="var(--color-text-muted)"/>
+              <rect x="50" y="232" width="200" height="52" rx="10" fill="var(--color-primary-highlight)" stroke="var(--color-primary)"/>
+              <text x="150" y="254" font-size="16" font-weight="700" fill="var(--color-primary)">Output</text>
+              <text x="150" y="273" font-size="14" fill="var(--color-text)">Map and report</text>
+            </g>
+          </svg>
+          <figcaption>Software is used at every stage of a GPS survey, from planning to the final map.</figcaption>
+        </figure>
+
+        <div class="callout">
+          <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></span>
+          <div>
+            <strong>If the question wording changes</strong>
+            <p>&ldquo;Explain in detail GPS Software&rdquo; (Summer 2024, 6 marks): write this same answer, but explain field and office software as two types.</p>
+          </div>
+        </div>
+
         <h2 id="quiz">Quick Check</h2>
         <div class="quiz-card" data-quiz>
           <div class="quiz-head">
@@ -352,6 +451,7 @@
           <li><a href="#collection">Data Collection &amp; Processing</a></li>
           <li><a href="#plotting">Plotting on a Map</a></li>
           <li><a href="#errors">Errors in GPS</a></li>
+          <li><a href="#exam-practice">Exam Practice</a></li>
           <li><a href="#quiz">Quick Check</a></li>
         </ul>
       </aside>
