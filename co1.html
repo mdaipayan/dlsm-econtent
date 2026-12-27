@@ -364,7 +364,7 @@
         <p>Digital land surveying underpins topographic mapping, cadastral (land parcel) surveys, construction layout and as-built surveys, highway and railway alignment, hydrographic surveys, mining volume computation, and the geospatial base data used in Geographic Information Systems (GIS).</p>
 
         <h2 id="exam-practice">Exam practice</h2>
-        <p>Both questions are from the RTMNU Summer 2025 paper, 7 marks each. First write your own answer, then compare. The marks shown for each part are a guide only, not an official marking scheme.</p>
+        <p>All four questions are from the RTMNU Summer 2025 paper, 7 marks each. The topics of Q3 and Q4 also came in Summer 2024. First write your own answer, then compare. The marks shown for each part are a guide only, not an official marking scheme.</p>
 
         <h3 id="exam-cadastral">Q1. Explain the necessity of digital land surveying in relation to Cadastral Survey. (7 marks)</h3>
         <p><strong>Meaning (1 mark):</strong> A cadastral survey fixes the boundaries, area and location of land plots. It is used for ownership records, land tax and settling disputes.</p>
@@ -438,6 +438,91 @@
           </svg>
           <figcaption>Digital surveying is used at every stage of a civil engineering project.</figcaption>
         </figure>
+
+        <h3 id="exam-control">Q3. Explain in detail how to establish control point in digital land surveying. (7 marks)</h3>
+        <p><strong>Meaning (1 mark):</strong> Control points are fixed points on the ground whose position (E, N) or height (RL), or both, are known accurately. All other details are measured from them, so an error in control affects the whole survey.</p>
+        <p><strong>Levels of control (1 mark):</strong> Work goes from the whole to the part.</p>
+        <ul>
+          <li><strong>National control:</strong> Survey of India points, benchmarks and CORS stations</li>
+          <li><strong>Project control:</strong> a few accurate points around the site</li>
+          <li><strong>Working control:</strong> points near the work, for details and setting out</li>
+        </ul>
+        <p><strong>Steps (4 marks):</strong></p>
+        <ol>
+          <li><strong>Reconnaissance:</strong> visit the site and study old maps and records.</li>
+          <li><strong>Select the points:</strong> choose firm and safe ground, with open sky for GNSS and a clear view to other points for total station.</li>
+          <li><strong>Mark the points:</strong> build a concrete pillar with a metal marker, and give it a number.</li>
+          <li><strong>Observe:</strong> use static GNSS or a closed total station traverse, starting from known control. Use levelling where accurate heights are needed.</li>
+          <li><strong>Calculate and adjust:</strong> find the closing error. If it is within the limit, adjust it. If not, measure again.</li>
+          <li><strong>Check:</strong> measure some points again independently.</li>
+          <li><strong>Record:</strong> note the coordinates, RL, location sketch and photo of each point.</li>
+        </ol>
+        <p><strong>Sketch (1 mark):</strong></p>
+        <figure class="diagram-card">
+          <svg viewBox="40 25 410 285" style="width:100%;max-width:520px;margin-inline:auto" role="img" aria-label="Sketch of control points: a closed network A B C D is joined to a known control point, and working control points near the building are fixed from it">
+            <g stroke="var(--color-primary)" stroke-width="1.8" fill="none"><polygon points="200,64 400,58 430,200 180,206"/><path d="M70 90 L200 64 M70 90 L180 206"/></g>
+            <path d="M180 206 L262 172 L430 200 M400 58 L370 98 L200 64" stroke="var(--color-success)" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+            <rect x="272" y="112" width="84" height="42" rx="2" fill="var(--color-surface-offset)" stroke="var(--color-text-muted)"/>
+            <polygon points="70,78 58,99 82,99" fill="var(--color-amber)"/>
+            <g fill="var(--color-primary)"><circle cx="200" cy="64" r="6"/><circle cx="400" cy="58" r="6"/><circle cx="430" cy="200" r="6"/><circle cx="180" cy="206" r="6"/></g>
+            <g fill="var(--color-success)"><rect x="257" y="167" width="11" height="11"/><rect x="365" y="93" width="11" height="11"/></g>
+            <g font-size="16" font-weight="700" fill="var(--color-text)" text-anchor="middle"><text x="200" y="50">A</text><text x="400" y="44">B</text><text x="430" y="226">C</text><text x="180" y="232">D</text><text x="314" y="138" font-size="15">Building</text></g>
+            <polygon points="60,254 52,268 68,268" fill="var(--color-amber)"/><circle cx="260" cy="262" r="5.5" fill="var(--color-primary)"/><rect x="54" y="286" width="11" height="11" fill="var(--color-success)"/>
+            <g font-size="15" fill="var(--color-text)"><text x="76" y="267">Known control point</text><text x="274" y="267">Project control</text><text x="76" y="297">Working control</text></g>
+          </svg>
+          <figcaption>Whole to part: known control fixes the project control (A, B, C, D), and project control fixes the working control near the building.</figcaption>
+        </figure>
+
+        <div class="callout">
+          <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></span>
+          <div>
+            <strong>If the question wording changes</strong>
+            <p>&ldquo;List out various methods of establishment of control point and explain any one&rdquo; (Summer 2024): first list GNSS static, RTK/CORS, closed traverse, triangulation and levelling (for heights). Then explain one method.</p>
+          </div>
+        </div>
+
+        <h3 id="exam-advanced">Q4. What are Advanced Digital Land Surveying Methods? Explain any one in detail. (7 marks)</h3>
+        <p><strong>Meaning (1 mark):</strong> These methods collect a large amount of position data quickly, using satellites, sensors, cameras or lasers. Software then makes maps and 3D models.</p>
+        <p><strong>Methods (3 marks):</strong></p>
+        <ol>
+          <li><strong>GNSS with RTK/CORS:</strong> gives positions to a few centimetres in real time.</li>
+          <li><strong>Drone photogrammetry:</strong> makes maps from overlapping photos.</li>
+          <li><strong>LiDAR:</strong> laser pulses measure millions of 3D points, called a point cloud.</li>
+          <li><strong>Mobile mapping:</strong> GNSS, cameras and scanners on a moving vehicle, for roads and railways.</li>
+          <li><strong>Satellite remote sensing:</strong> images of large areas, for land use and flood maps.</li>
+        </ol>
+        <p><strong>Drone photogrammetry in detail (2 marks):</strong></p>
+        <ol>
+          <li>Plan the flight and take permission where needed.</li>
+          <li>Fix ground control points (GCPs) by RTK GNSS.</li>
+          <li>Fly the drone and take overlapping photos.</li>
+          <li>Process the photos in software, using the GCPs.</li>
+          <li>Check accuracy with separate check points.</li>
+          <li>Prepare the orthophoto map, ground model and contours.</li>
+        </ol>
+        <p><em>Advantage:</em> fast, and safer in difficult areas. <em>Limitation:</em> trees hide the ground, and wind and rain stop the work.</p>
+        <p><strong>Sketch (1 mark):</strong></p>
+        <figure class="diagram-card">
+          <svg viewBox="45 20 410 225" style="width:100%;max-width:520px;margin-inline:auto" role="img" aria-label="Sketch of a drone survey: the drone takes overlapping photos along its flight line above three ground control points">
+            <g fill="var(--color-primary)" fill-opacity="0.18" stroke="var(--color-primary)"><polygon points="160,48 80,166 240,166"/><polygon points="250,48 170,166 330,166"/><polygon points="340,48 260,166 420,166"/></g>
+            <path d="M142 36 H178 M232 36 H268 M322 36 H358" stroke="var(--color-text-muted)" stroke-width="2.5"/>
+            <g fill="var(--color-text)"><rect x="152" y="36" width="16" height="11" rx="2"/><rect x="242" y="36" width="16" height="11" rx="2"/><rect x="332" y="36" width="16" height="11" rx="2"/></g>
+            <path d="M368 36 H420" stroke="var(--color-text-muted)" stroke-width="2"/><path d="M419 30 L430 36 L419 42 Z" fill="var(--color-text-muted)"/>
+            <path d="M50 167 H450" stroke="var(--color-success)" stroke-width="3"/>
+            <g fill="var(--color-amber)"><rect x="94" y="161" width="12" height="12"/><rect x="244" y="161" width="12" height="12"/><rect x="394" y="161" width="12" height="12"/></g>
+            <rect x="52" y="195" width="16" height="11" rx="2" fill="var(--color-text)"/><rect x="252" y="194" width="16" height="12" fill="var(--color-primary)" fill-opacity="0.18" stroke="var(--color-primary)"/><rect x="54" y="223" width="12" height="12" fill="var(--color-amber)"/>
+            <g font-size="15" fill="var(--color-text)"><text x="76" y="206">Drone with camera</text><text x="276" y="206">Overlapping photos</text><text x="76" y="235">Ground control point (GCP)</text></g>
+          </svg>
+          <figcaption>Drone photogrammetry: overlapping photos are joined in software and fixed to the ground by GCPs.</figcaption>
+        </figure>
+
+        <div class="callout">
+          <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></span>
+          <div>
+            <strong>If the question wording changes</strong>
+            <p>&ldquo;Explain in detail advanced digital land surveying methods&rdquo; (Summer 2024): write 2&ndash;3 lines on each method, not only the drone.</p>
+          </div>
+        </div>
 
         <h2 id="quiz">Quick Check</h2>
         <div class="quiz-card" data-quiz>
