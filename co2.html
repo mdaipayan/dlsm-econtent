@@ -247,7 +247,7 @@
         </div>
 
         <h2 id="exam-practice">Exam practice</h2>
-        <p>Q1 to Q3 are from the RTMNU Summer 2025 paper, and Q4 is from Summer 2024. The topics of Q1 and Q2 came in both years. First write your own answer, then compare. The marks shown for each part are a guide only, not an official marking scheme.</p>
+        <p>Q1, Q2, Q3 and Q5 are from the RTMNU Summer 2025 paper, and Q4 is from Summer 2024. The topics of Q1 and Q2 came in both years. First write your own answer, then compare. The marks shown for each part are a guide only, not an official marking scheme.</p>
 
         <h3 id="exam-segments">Q1. State and explain various segment on which GPS surveying works. (7 marks)</h3>
         <p><strong>Meaning (1 mark):</strong> GPS is a satellite system that gives position, velocity and time anywhere on Earth, in all weather. It has three segments: space, control and user.</p>
@@ -420,6 +420,75 @@
         </figure>
 
         <p><em>To draw it easily:</em> draw only 3 or 4 code changes. The labels matter more than the number of waves.</p>
+
+        <h3 id="exam-gps-advantages">Q5. Enumerate the advantages of GPS Surveying over Traditional Surveying Method. (7 marks)</h3>
+        <p><strong>Introduction (1 mark):</strong> Traditional surveying uses chain, compass, theodolite and level. GPS surveying finds the position of a point directly from satellite signals.</p>
+        <p><strong>Advantages (6 marks, any six points):</strong></p>
+        <table class="data-table">
+          <thead><tr><th>Point</th><th>Traditional method</th><th>GPS method</th></tr></thead>
+          <tbody>
+            <tr><td>1. Line of sight</td><td>Stations must see each other</td><td>Not needed between stations, only open sky</td></tr>
+            <tr><td>2. Distance</td><td>Many stations needed for long distances</td><td>Points many kilometres apart can be connected</td></tr>
+            <tr><td>3. Weather and time</td><td>Work stops in darkness, fog or rain</td><td>Can work day and night, in most weather</td></tr>
+            <tr><td>4. Speed</td><td>Slow</td><td>RTK takes only seconds at each point</td></tr>
+            <tr><td>5. Team</td><td>More people needed</td><td>One person can work with a rover</td></tr>
+            <tr><td>6. Recording</td><td>By hand, so mistakes are possible</td><td>Stored digitally</td></tr>
+            <tr><td>7. Coordinates</td><td>Calculated later from angles and distances</td><td>Obtained directly in a common world system</td></tr>
+            <tr><td>8. Error build-up</td><td>Error increases from station to station</td><td>Each point is fixed from the base, so error does not build up in the same way</td></tr>
+          </tbody>
+        </table>
+        <p><em>Limitation:</em> GPS works poorly under trees, near tall buildings and indoors. There, a total station is better.</p>
+
+        <h3 id="plotting-exercise">Plotting exercise</h3>
+        <p>This is practice data, not a real survey and not a university question. It practises the second part of CO2: plotting the details on a map.</p>
+        <p><strong>Question:</strong> A GPS survey gave these points in UTM zone 44N. Plot them to a scale of <strong>1:500</strong> and draw the plot boundary.</p>
+        <table class="data-table">
+          <thead><tr><th>Point</th><th>Easting (m)</th><th>Northing (m)</th><th>Detail</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>327010</td><td>2366010</td><td>Boundary</td></tr>
+            <tr><td>2</td><td>327090</td><td>2366020</td><td>Boundary</td></tr>
+            <tr><td>3</td><td>327080</td><td>2366080</td><td>Boundary</td></tr>
+            <tr><td>4</td><td>327020</td><td>2366070</td><td>Boundary</td></tr>
+            <tr><td>5</td><td>327040</td><td>2366040</td><td>Well</td></tr>
+            <tr><td>6</td><td>327070</td><td>2366050</td><td>Electric pole</td></tr>
+          </tbody>
+        </table>
+        <p><strong>Solution</strong></p>
+        <ol>
+          <li>Take the origin at E 327000, N 2366000.</li>
+          <li>At 1:500, 1 m on the ground = 2 mm on paper. So subtract the origin and multiply by 2, as in the table below.</li>
+          <li>Plot the points, join 1-2-3-4-1, and mark the well and pole.</li>
+          <li>Add the grid, north arrow, scale and legend. The drawing fits on one A4 sheet.</li>
+        </ol>
+        <table class="data-table">
+          <thead><tr><th>Point</th><th>Right (mm)</th><th>Up (mm)</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>20</td><td>20</td></tr>
+            <tr><td>2</td><td>180</td><td>40</td></tr>
+            <tr><td>3</td><td>160</td><td>160</td></tr>
+            <tr><td>4</td><td>40</td><td>140</td></tr>
+            <tr><td>5</td><td>80</td><td>80</td></tr>
+            <tr><td>6</td><td>140</td><td>100</td></tr>
+          </tbody>
+        </table>
+        <figure class="diagram-card">
+          <svg viewBox="16 22 410 420" style="width:100%;max-width:520px;margin-inline:auto" role="img" aria-label="Solution map on a 20 metre grid: boundary through points 1, 2, 3 and 4, a well at point 5 and an electric pole at point 6">
+            <polygon points="120,280 360,250 330,70 150,100" fill="var(--color-success-highlight)" stroke="var(--color-success)" stroke-width="2.2"/>
+            <path d="M90 50V310M150 50V310M210 50V310M270 50V310M330 50V310M390 50V310M90 310H390M90 250H390M90 190H390M90 130H390M90 70H390" stroke="var(--color-text-muted)" stroke-width="0.6" opacity="0.6" fill="none"/>
+            <g fill="var(--color-amber)"><circle cx="120" cy="280" r="5"/><circle cx="360" cy="250" r="5"/><circle cx="330" cy="70" r="5"/><circle cx="150" cy="100" r="5"/><circle cx="100" cy="374" r="5"/></g>
+            <g fill="none" stroke="var(--color-primary)" stroke-width="3"><circle cx="210" cy="190" r="7"/><circle cx="270" cy="374" r="6"/></g>
+            <g fill="var(--color-text)"><rect x="294" y="154" width="12" height="12"/><rect x="94" y="394" width="12" height="12"/></g>
+            <g font-size="16" font-weight="700" fill="var(--color-text)" text-anchor="middle"><text x="116" y="301">1</text><text x="374" y="267">2</text><text x="346" y="62">3</text><text x="136" y="92">4</text><text x="227" y="181">5</text><text x="317" y="150">6</text><text x="408" y="44">N</text></g>
+            <path d="M408 92V60" stroke="var(--color-amber)" stroke-width="2.2"/><path d="M402 62L408 50L414 62Z" fill="var(--color-amber)"/>
+            <g font-size="14" fill="var(--color-text)"><text x="20" y="38">Northing (m)</text><g text-anchor="end"><text x="84" y="314">2366000</text><text x="84" y="195">2366040</text><text x="84" y="75">2366080</text></g><g text-anchor="middle"><text x="90" y="330">327000</text><text x="210" y="330">327040</text><text x="330" y="330">327080</text><text x="240" y="349">Easting (m)</text></g>
+              <text x="114" y="379">Boundary point</text><text x="284" y="379">Well</text><text x="114" y="405">Electric pole</text><text x="270" y="430" text-anchor="middle">0</text><text x="330" y="430" text-anchor="middle">20 m</text></g>
+            <path d="M270 400V408H330V400" fill="none" stroke="var(--color-text-muted)" stroke-width="2"/>
+          </svg>
+          <figcaption>Finished map (not at 1:500 on the screen; use the scale bar). Your drawing should look like this.</figcaption>
+        </figure>
+
+        <p><strong>Check:</strong> side 1&ndash;2 = &radic;(80&sup2; + 10&sup2;) = 80.62 m, so it should measure about <strong>161 mm</strong> on paper. The plot area is <strong>4200 m&sup2;</strong>.</p>
+        <p><strong>In QGIS:</strong> save the first table as a CSV file, then use Layer &rsaquo; Add Layer &rsaquo; Add Delimited Text Layer. Set X = Easting, Y = Northing, and CRS = EPSG:32644. Compare the area with 4200 m&sup2;, using Cartesian (flat) measurement. An ellipsoidal area may differ slightly.</p>
 
         <h2 id="quiz">Quick Check</h2>
         <div class="quiz-card" data-quiz>
