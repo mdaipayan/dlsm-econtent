@@ -363,6 +363,82 @@
         <h2 id="applications">Applications</h2>
         <p>Digital land surveying underpins topographic mapping, cadastral (land parcel) surveys, construction layout and as-built surveys, highway and railway alignment, hydrographic surveys, mining volume computation, and the geospatial base data used in Geographic Information Systems (GIS).</p>
 
+        <h2 id="exam-practice">Exam practice</h2>
+        <p>Both questions are from the RTMNU Summer 2025 paper, 7 marks each. First write your own answer, then compare. The marks shown for each part are a guide only, not an official marking scheme.</p>
+
+        <h3 id="exam-cadastral">Q1. Explain the necessity of digital land surveying in relation to Cadastral Survey. (7 marks)</h3>
+        <p><strong>Meaning (1 mark):</strong> A cadastral survey fixes the boundaries, area and location of land plots. It is used for ownership records, land tax and settling disputes.</p>
+        <p><strong>Problems in old records (1 mark):</strong> Many old maps were made by chain and plane table. Paper maps shrink and tear, boundary marks get lost, and updating the map after a sale or division is slow.</p>
+        <p><strong>Why digital survey is needed (3 marks, any six points):</strong></p>
+        <ol>
+          <li><strong>Accuracy:</strong> plot corners are measured to a few centimetres with a total station or RTK GNSS.</li>
+          <li><strong>Permanent record:</strong> each corner has coordinates, so a lost boundary mark can be set out again.</li>
+          <li><strong>Correct area:</strong> software calculates the area from the coordinates.</li>
+          <li><strong>Fewer disputes:</strong> neighbouring plots share the same corners, so gaps and overlaps are easy to find.</li>
+          <li><strong>Easy updating:</strong> a sale or division of land is edited in the digital map.</li>
+          <li><strong>Link with ownership:</strong> in GIS, each plot is joined to its owner's record.</li>
+          <li><strong>Speed:</strong> drones can cover a whole village quickly.</li>
+        </ol>
+        <p><strong>Example (1 mark):</strong> In the SVAMITVA scheme, village residential areas are mapped by drone, and owners get property cards.</p>
+        <p><strong>Sketch (1 mark):</strong></p>
+        <figure class="diagram-card">
+          <svg viewBox="45 15 390 315" style="width:100%;max-width:520px;margin-inline:auto" role="img" aria-label="Sketch of a digital cadastral survey: the corners of three plots are measured from two control points">
+            <g stroke="var(--color-text-muted)" stroke-width="1.5">
+              <polygon points="60,40 180,30 180,180 60,190" fill="var(--color-primary-highlight)"/>
+              <polygon points="180,30 300,40 300,180 180,180" fill="var(--color-amber-highlight)"/>
+              <polygon points="300,40 410,30 420,175 300,180" fill="var(--color-success-highlight)"/>
+            </g>
+            <g font-size="16" font-weight="700" fill="var(--color-text)" text-anchor="middle">
+              <text x="120" y="115">Plot 101</text><text x="240" y="115">Plot 102</text><text x="358" y="115">Plot 103</text>
+              <text x="90" y="273">CP1</text><text x="390" y="273">CP2</text>
+            </g>
+            <g stroke="var(--color-primary)" stroke-width="1.2" stroke-dasharray="5 4"><line x1="90" y1="245" x2="60" y2="190"/><line x1="90" y1="245" x2="180" y2="180"/><line x1="90" y1="245" x2="300" y2="180"/><line x1="390" y1="245" x2="300" y2="180"/><line x1="390" y1="245" x2="420" y2="175"/></g>
+            <line x1="98" y1="250" x2="382" y2="250" stroke="var(--color-text-muted)" stroke-width="1.5"/>
+            <g fill="var(--color-amber)"><circle cx="60" cy="40" r="4.5"/><circle cx="180" cy="30" r="4.5"/><circle cx="300" cy="40" r="4.5"/><circle cx="410" cy="30" r="4.5"/><circle cx="60" cy="190" r="4.5"/><circle cx="180" cy="180" r="4.5"/><circle cx="300" cy="180" r="4.5"/><circle cx="420" cy="175" r="4.5"/></g>
+            <g fill="var(--color-primary)"><polygon points="90,238 80,256 100,256"/><polygon points="390,238 380,256 400,256"/><polygon points="70,288 62,302 78,302"/></g>
+            <circle cx="230" cy="295" r="4.5" fill="var(--color-amber)"/>
+            <line x1="60" y1="318" x2="80" y2="318" stroke="var(--color-primary)" stroke-width="1.2" stroke-dasharray="5 4"/>
+            <g font-size="15" fill="var(--color-text)"><text x="88" y="300">Control point</text><text x="244" y="300">Plot corner (E, N)</text><text x="88" y="323">Measured line</text></g>
+          </svg>
+          <figcaption>Digital cadastral survey: plot corners are measured from control points, so every corner has coordinates.</figcaption>
+        </figure>
+
+        <h3 id="exam-applications">Q2. Explain in detail about application of digital surveying in Civil Engineering. (7 marks)</h3>
+        <p><strong>Introduction (1 mark):</strong> Digital surveying uses total station, GNSS, drones and laser scanners to measure, store and process data electronically. It is used from planning to maintenance.</p>
+        <p><strong>Applications (5 marks, any five with explanation):</strong></p>
+        <ol>
+          <li><strong>Topographic survey:</strong> contour maps for selecting a site and planning the layout.</li>
+          <li><strong>Roads, railways and canals:</strong> fixing the alignment, and preparing longitudinal and cross sections.</li>
+          <li><strong>Earthwork:</strong> cut and fill volumes are calculated from ground models before and after the work.</li>
+          <li><strong>Setting out:</strong> column centres, bridge piers and road centre lines are marked from design coordinates.</li>
+          <li><strong>As-built survey:</strong> finished work is measured and compared with the drawing.</li>
+          <li><strong>Monitoring:</strong> small movements of dams, bridges and slopes are found by repeated measurement.</li>
+          <li><strong>Water and utility works:</strong> levels for pipelines and drainage, and maps of underground services.</li>
+        </ol>
+        <p><strong>Sketch (1 mark):</strong></p>
+        <figure class="diagram-card">
+          <svg viewBox="0 0 300 292" style="width:100%;max-width:320px;margin-inline:auto" role="img" aria-label="Sketch of four project stages in order: planning, construction, as-built survey and monitoring">
+            <g text-anchor="middle">
+              <rect x="50" y="4" width="200" height="52" rx="10" fill="var(--color-primary-highlight)" stroke="var(--color-primary)"/>
+              <text x="150" y="26" font-size="16" font-weight="700" fill="var(--color-primary)">Planning</text>
+              <text x="150" y="45" font-size="14" fill="var(--color-text)">Maps, contours</text>
+              <path d="M150 58 V70" stroke="var(--color-text-muted)" stroke-width="2"/><path d="M144 69 L150 78 L156 69 Z" fill="var(--color-text-muted)"/>
+              <rect x="50" y="80" width="200" height="52" rx="10" fill="var(--color-primary-highlight)" stroke="var(--color-primary)"/>
+              <text x="150" y="102" font-size="16" font-weight="700" fill="var(--color-primary)">Construction</text>
+              <text x="150" y="121" font-size="14" fill="var(--color-text)">Setting out</text>
+              <path d="M150 134 V146" stroke="var(--color-text-muted)" stroke-width="2"/><path d="M144 145 L150 154 L156 145 Z" fill="var(--color-text-muted)"/>
+              <rect x="50" y="156" width="200" height="52" rx="10" fill="var(--color-primary-highlight)" stroke="var(--color-primary)"/>
+              <text x="150" y="178" font-size="16" font-weight="700" fill="var(--color-primary)">As-built</text>
+              <text x="150" y="197" font-size="14" fill="var(--color-text)">Check the work</text>
+              <path d="M150 210 V222" stroke="var(--color-text-muted)" stroke-width="2"/><path d="M144 221 L150 230 L156 221 Z" fill="var(--color-text-muted)"/>
+              <rect x="50" y="232" width="200" height="52" rx="10" fill="var(--color-primary-highlight)" stroke="var(--color-primary)"/>
+              <text x="150" y="254" font-size="16" font-weight="700" fill="var(--color-primary)">Monitoring</text>
+              <text x="150" y="273" font-size="14" fill="var(--color-text)">Small movements</text>
+            </g>
+          </svg>
+          <figcaption>Digital surveying is used at every stage of a civil engineering project.</figcaption>
+        </figure>
+
         <h2 id="quiz">Quick Check</h2>
         <div class="quiz-card" data-quiz>
           <div class="quiz-head">
@@ -496,6 +572,7 @@
           <li><a href="#advanced-methods">Advanced Digital Methods</a></li>
           <li><a href="#india">Digital Surveying in India</a></li>
           <li><a href="#applications">Applications</a></li>
+          <li><a href="#exam-practice">Exam Practice</a></li>
           <li><a href="#quiz">Quick Check</a></li>
         </ul>
       </aside>
