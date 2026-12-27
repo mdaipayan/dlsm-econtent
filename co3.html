@@ -74,7 +74,7 @@
 
         <h2 id="principle">Differential Correction Principle</h2>
         <p>DGPS uses a <strong>base station</strong> set up on a point whose exact coordinates are already known, and one or more <strong>rover</strong> receivers moving over the area to be surveyed. Because both receivers see largely the same satellites through nearly the same atmosphere, most error sources (satellite clock, ephemeris, ionospheric and tropospheric delay) affect them almost identically.</p>
-        <p>The base station computes the difference between its known position and the position GPS alone gives it — this difference is the <strong>correction</strong>. That correction is transmitted to the rover and applied to the rover's own GPS solution, cancelling out the shared error.</p>
+        <p>The base station computes the difference between its known position and the position GPS alone gives it — this difference is the <strong>correction</strong>. That correction is transmitted to the rover and applied to the rover's own GPS solution, cancelling out the shared error. This is the simple idea. In practice, DGPS usually corrects the measured distance to each satellite, not the final position.</p>
         <figure class="diagram-card">
           <svg viewBox="0 0 600 240" role="img" aria-label="Diagram showing a GPS base station broadcasting a correction signal to a rover receiver">
             <g fill="var(--color-primary)">
